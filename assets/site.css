@@ -247,7 +247,7 @@ p.eyebrow{font-size:12px;letter-spacing:.28em;max-width:none}
 /* production additions */
 [data-page]{display:block}
 main{animation:pagein .6s var(--ease) both}
-@keyframes pagein{from{opacity:0}to{opacity:1}}
+@keyframes pagein{from{opacity:.01}to{opacity:1}}
 .links{display:flex;flex-wrap:wrap;gap:8px 28px}
 .links .go{font-size:12px}
 a.inline{color:var(--oxblood);text-decoration:none;background:linear-gradient(var(--gold),var(--gold)) left bottom/100% 1px no-repeat;padding-bottom:2px}
@@ -288,8 +288,8 @@ svg.crest{display:block;height:auto;aspect-ratio:4/3;overflow:visible}
 .js [data-r].in{opacity:1;transform:none}
 .js .rule[data-line]{transform:scaleX(0);transition:transform 1.4s var(--ease);transition-delay:var(--d,0s)}
 .js .rule[data-line].in{transform:scaleX(1)}
-@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
-@keyframes settle{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:.01;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:.01;transform:scale(.97)}to{opacity:1;transform:none}}
 .hero [data-h],.phero [data-h]{animation:rise 1s var(--ease) both;animation-delay:calc(var(--d,0s) * .7)}
 .seal .crest{animation:settle 1.8s var(--ease) .25s both}
 
